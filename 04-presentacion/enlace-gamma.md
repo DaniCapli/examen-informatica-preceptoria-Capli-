@@ -1,6 +1,6 @@
 # Presentación en Gamma
 
-- **Enlace público de Gamma:**
+- **Enlace público de Gamma:** [[ENLACE](https://gamma.app/docs/INFORME-DE-PRECEPTORIA-DIAGNOSTICO-Y-ACCIONES-SOBRE-CONVIVENCIA-D-6sudrykkxqvgld5)]
 
 ## Estructura obligatoria (5 láminas)
 1. Portada (tema, nombre, carrera)
